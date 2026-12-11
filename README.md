@@ -1,5 +1,8 @@
 
 # 📚 학습 일지
+### 📂 [Algorithm](posts/Algorithm/)
+- [재귀](posts/Algorithm/재귀.md)
+
 ### 📂 [C++](posts/C++/)
 - [optional](posts/C++/optional.md)
 - [move](posts/C++/move.md)
