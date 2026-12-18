@@ -21,6 +21,9 @@
 - [PriorityQueue](posts/DataStructure/PriorityQueue.md)
 - [HashTable](posts/DataStructure/HashTable.md)
 
+### 📂 [Debuging](posts/Debuging/)
+- [완료통지에서_연쇄_송신_깨짐](posts/Debuging/완료통지에서_연쇄_송신_깨짐.md)
+
 ### 📂 [Network](posts/Network/)
 - [TCP_2025-04-01](posts/Network/TCP_2025-04-01.md)
 
